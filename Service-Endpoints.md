@@ -1,3 +1,5 @@
+All of these endpoint require an API key in the HTTP headers key attribute.
+
 Endpoint | Type | Description
 ---------- | ----- | -------------
 /service/all | GET | Returns all of the services in the DB.
