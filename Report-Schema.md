@@ -1,36 +1,791 @@
-{ "_id" : ObjectId("59dda1d3dbeaf50bd8c20eda"), "date" : "1951-10-31", "report" : { "specimen" : { "title" : "Speci
-men Activiy", "activities" : { "totals" : { "data" : { "specimenTotal" : { "title" : "Specimen Total", "inputs" : {
- "count" : { "placeholder" : "Count", "value" : "84354" } } } } }, "collectionDevelopment" : { "title" : "Collectio
-n Development", "data" : { "exchangesReceived" : { "title" : "Exchanges Received", "inputs" : { "institutions" : { 
-"placeholder" : "Institutions/Individuals" }, "specimens" : { "placeholder" : "Specimens" } } }, "exchangesSent" : 
-{ "title" : "Exchanges Sent", "inputs" : { "institutions" : { "placeholder" : "Institutions/Individuals" }, "specim
-ens" : { "placeholder" : "Specimens" } } }, "giftsReceived" : { "title" : "Gifts Received", "inputs" : { "instituti
-ons" : { "placeholder" : "Institutions/Individuals" }, "specimens" : { "placeholder" : "Specimens" } } }, "staffCol
-lections" : { "title" : "Staff Collections", "inputs" : { "institutions" : { "placeholder" : "Institutions/Individu
-als" }, "specimens" : { "placeholder" : "Specimens" } } } } }, "database" : { "title" : "Database", "data" : { "tot
-alEntered" : { "title" : "Total Entered", "inputs" : { "specimens" : { "placeholder" : "Specimens" } } }, "georefer
-enced" : { "title" : "Georeferenced", "inputs" : { "specimens" : { "placeholder" : "Specimens" } } }, "imaged" : { 
-"title" : "Imaged", "inputs" : { "specimens" : { "placeholder" : "Specimens" } } }, "imagesProcessed" : { "title" :
- "Images Processed", "inputs" : { "specimens" : { "placeholder" : "Specimens" } } } } }, "otherSpecimenActivity" : 
-{ "title" : "Other Specimen Activity", "data" : { "loansSent" : { "title" : "Loans Sent", "inputs" : { "institution
-s" : { "placeholder" : "Institutions/Individuals" }, "specimens" : { "placeholder" : "Specimens" } } }, "loansRecie
-ved" : { "title" : "Loans Received", "inputs" : { "institutions" : { "placeholder" : "Institutions/Individuals" }, 
-"specimens" : { "placeholder" : "Specimens" } } }, "loansReturnedToUTC" : { "title" : "Loans Returned to UTC", "inp
-uts" : { "institutions" : { "placeholder" : "Institutions/Individuals" }, "specimens" : { "placeholder" : "Specimen
-s" } } }, "loansReturnedByUTC" : { "title" : "Loans Returned by UTC", "inputs" : { "institutions" : { "placeholder"
- : "Institutions/Individuals" }, "specimens" : { "placeholder" : "Specimens" } } }, "loansTransferredByUTC" : { "ti
-tle" : "Loans Transferred by UTC", "inputs" : { "institutions" : { "placeholder" : "Institutions/Individuals" }, "s
-pecimens" : { "placeholder" : "Specimens" } } }, "localLoans" : { "title" : "Local Loans", "inputs" : { "institutio
-ns" : { "placeholder" : "Institutions/Individuals" }, "specimens" : { "placeholder" : "Specimens" } } }, "photograp
-hicSlidesLoaned" : { "title" : "Photographic Slides Loaned", "inputs" : { "institutions" : { "placeholder" : "Insti
-tutions/Individuals" }, "specimens" : { "placeholder" : "Specimens" } } } } } } }, "service" : { "title" : "Service
- Activiy", "activities" : { "utahStateUniversity" : { "title" : "Utah State University", "data" : { "biology" : { "
-title" : "Biology", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } }
- }, "naturalResources" : { "title" : "Natural Resources", "inputs" : { "time" : { "placeholder" : "Time" }, "reques
-ts" : { "placeholder" : "Requests" } } }, "landscapeArchitecture" : { "title" : "Landscape Architecture", "inputs" 
-: { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "plantsSoilsBiometeorolog
-y" : { "title" : "Plants, Soils, & Biometeorology", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : 
-{ "placeholder" : "Requests" } } }, "extension" : { "title" : "Extension", "inputs" : { "time" : { "placeholder" : 
-aceholder" : "Faculty Count" }, "studentCount" : { "placeholder" : "Student Count" } } }, "landscapeArchitecture" :
-"Time" }, "requests" : { "placeholder" : "Requests" } } }, "misc" : { "title" : "Miscellaneous", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "utcDevelopment" : { "title" : "UTC Development", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } } } }, "local" : { "title" : "Local", "data" : { "consultants" : { "title" : "Consultants", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "schools" : { "title" : "Schools", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "scouts" : { "title" : "Scouts", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "generalPublic" : { "title" : "General Public", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "misc" : { "title" : "Miscellaneous", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } } } }, "federalAgencies" : { "title" : "Federal Agencies", "data" : { "usda" : { "title" : "USDA [ARS, USFS, SCS]", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "usdi" : { "title" : "USDI [NPS, BLM, NBS]", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "misc" : { "title" : "Miscellaneous [NAS, DOD]", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } } } }, "other" : { "title" : "Other", "data" : { "commercialCompanies" : { "title" : "Commercial Companies", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "foreignGovernments" : { "title" : "Foreign Governments", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "nonProfitAgencies" : { "title" : "Non-Profit Agencies", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "otherUniversities" : { "title" : "Other Universities", "inputs" : { "time" : { "name" : "Time", "placeholder" : "Time" }, "requests" : { "name" : "Requests", "placeholder" : "Requests" } } }, "stateOfUtah" : { "title" : "State of Utah [UDOT, UNH]", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } }, "otherStates" : { "title" : "Other States", "inputs" : { "time" : { "placeholder" : "Time" }, "requests" : { "placeholder" : "Requests" } } } } } } }, "usage" : { "title" : "Usage Activiy", "activities" : { "libraryActivity" : { "title" : "Library Usage", "data" : { "itemsCheckedOut" : { "title" : "Items Checked Out", "inputs" : { "count" : { "placeholder" : "Count" } } }, "visits" : { "title" : "Visits", "inputs" : [ { "placeholder" : "Name" } ] } } }, "usuVisitation" : { "title" : "USU Visitation", "data" : { "biology" : { "title" : "Biology", "inputs" : { "facultyCount" : { "placeholder" : "Faculty Count" }, "studentCount" : { "placeholder" : "Student Count" } } }, "naturalResources" : { "title" : "Natural Resources", "inputs" : { "facultyCount" : { "placeholder" : "Faculty Count" }, "studentCount" : { "placeholder" : "Student Count" } } }, "landscapeArchitecture" : { "title" : "Landscape Architecture", "inputs" : { "facultyCount" : { "placeholder" : "Faculty Count" }, "studentCount" : { "placeholder" : "Student Count" } } }, "plantsSoilsBiometeorology" : { "title" : "Plants, Soils, & Biometeorology", "inputs" : { "facultyCount" : { "placeholder" : "Faculty Count" }, "studentCount" : { "placeholder" : "Student Count" } } }, "extension" : { "title" : "Extension", "inputs" : { "facultyCount" : { "placeholder" : "Faculty Count" }, "studentCount" : { "placeholder" : "Student Count" } } }, "misc" : { "title" : "Miscellaneous", "inputs" : { "facultyCount" : { "placeholder" : "Faculty Count" }, "studentCount" : { "placeholder" : "Student Count" } } } } }, "otherVisitation" : { "title" : "Other Visitation", "data" : { "fedUsdi" : { "title" : "Federal Agency USDI", "inputs" : { "count" : { "placeholder" : "Count" } } }, "fedUsda" : { "title" : "Federal Agency USDA", "inputs" : { "count" : { "placeholder" : "Count" } } }, "commercial" : { "title" : "Commercial", "inputs" : { "count" : { "placeholder" : "Count" } } }, "consultants" : { "title" : "Consultants", "inputs" : { "count" : { "placeholder" : "Count" } } }, "otherUniversities" : { "title" : "Other Herbaria and Universities", "inputs" : { "count" : { "placeholder" : "Count" } } }, "nonProfitAgencies" : { "title" : "Non-Profit Agencies", "inputs" : { "count" : { "placeholder" : "Count" } } }, "public" : { "title" : "Public", "inputs" : { "count" : { "placeholder" : "Count" } } }, "boyScouts" : { "title" : "Boy Scouts", "inputs" : { "count" : { "placeholder" : "Count" } } }, "stateOfUtah" : { "title" : "State of Utah", "inputs" : { "count" : { "placeholder" : "Count" } } }, "otherMisc" : { "title" : "Miscellaneous", "inputs" : { "count" : { "placeholder" : "Count" } } } } }, "groupUsage" : { "data" : { "otherNonCampusGroups" : { "inputs" : [ { "placeholder" : "Name" } ] }, "otherCampusGroups" : { "title" : "Other Campus Groups", "openEnded" : true, "inputs" : [ { "placeholder" : "Name" } ] }, "classUsage" : { "title" : "Class Usage", "openEnded" : true, "inputs" : [ { "placeholder" : "Name" } ] } } } } }, "facebook" : { "title" : "Facebook Activiy", "activities" : { "stats" : { "data" : { "pageLikes" : { "title" : "Page Likes", "inputs" : { "count" : { "placeholder" : "Count" } } }, "reachUtah" : { "title" : "Reach - Utah", "inputs" : { "count" : { "placeholder" : "Count" } } }, "reachUSA" : { "title" : "Reach - USA & territories", "inputs" : { "count" : { "placeholder" : "Count" } } }, "reachNonUS" : { "title" : "Reach - Non US", "inputs" : { "count" : { "placeholder" : "Count" } } }, "numberOfPosts" : { "title" : "Number of Posts", "inputs" : { "count" : { "placeholder" : "Count" } } }, "postReachMax" : { "title" : "Post Reach (Max)", "inputs" : { "count" : { "placeholder" : "Count" } } }, "postReachAverage" : { "title" : "Post Reach (Average)", "inputs" : { "count" : { "name" : "Count", "placeholder" : "Count" } } }, "postEngagementMax" : { "title" : "Post Engagement (Max)", "inputs" : { "count" : { "placeholder" : "Count" } } }, "postEngagementAverage" : { "title" : "Post Engagement (Average)", "inputs" : { "count" : { "placeholder" : "Count" } } } } } } } }, "fiscalYear" : 
-"1951" }
+### Report Object
+```javascript
+{  
+   "_id":ObjectId(string),
+   "date":dateString,
+   "report":{  
+      "specimen":{  
+         "title":"Specimen Activiy",
+         "activities":{  
+            "totals":{  
+               "data":{  
+                  "specimenTotal":{  
+                     "title":"Specimen Total",
+                     "inputs":{  
+                        "count":{  
+                           "placeholder":"Count",
+                           "value":integer
+                        }
+                     }
+                  }
+               }
+            },
+            "collectionDevelopment":{  
+               "title":"Collection Development",
+               "data":{  
+                  "exchangesReceived":{  
+                     "title":"Exchanges Received",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "exchangesSent":{  
+                     "title":"Exchanges Sent",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "giftsReceived":{  
+                     "title":"Gifts Received",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "staffCollections":{  
+                     "title":"Staff Collections",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  }
+               }
+            },
+            "database":{  
+               "title":"Database",
+               "data":{  
+                  "totalEntered":{  
+                     "title":"Total Entered",
+                     "inputs":{  
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "georeferenced":{  
+                     "title":"Georeferenced",
+                     "inputs":{  
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "imaged":{  
+                     "title":"Imaged",
+                     "inputs":{  
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "imagesProcessed":{  
+                     "title":"Images Processed",
+                     "inputs":{  
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  }
+               }
+            },
+            "otherSpecimenActivity":{  
+               "title":"Other Specimen Activity",
+               "data":{  
+                  "loansSent":{  
+                     "title":"Loans Sent",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "loansRecieved":{  
+                     "title":"Loans Received",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "loansReturnedToUTC":{  
+                     "title":"Loans Returned to UTC",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "loansReturnedByUTC":{  
+                     "title":"Loans Returned by UTC",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "loansTransferredByUTC":{  
+                     "title":"Loans Transferred by UTC",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "localLoans":{  
+                     "title":"Local Loans",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "photographicSlidesLoaned":{  
+                     "title":"Photographic Slides Loaned",
+                     "inputs":{  
+                        "institutions":{  
+                           "placeholder":"Institutions/Individuals",
+                           "value":integer
+                        },
+                        "specimens":{  
+                           "placeholder":"Specimens",
+                           "value":integer
+                        }
+                     }
+                  }
+               }
+            }
+         }
+      },
+      "service":{  
+         "title":"Service Activity",
+         "activities":{  
+            "utahStateUniversity":{  
+               "title":"Utah State University",
+               "data":{  
+                  "biology":{  
+                     "title":"Biology",
+                     "inputs":{  
+                        "time":{  
+                           "placeholder":"Time",
+                           "value":integer
+                        },
+                        "requests":{  
+                           "placeholder":"Requests",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "naturalResources":{  
+                     "title":"Natural Resources",
+                     "inputs":{  
+                        "time":{  
+                           "placeholder":"Time",
+                           "value":integer
+                        },
+                        "requests":{  
+                           "placeholder":"Requests",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "landscapeArchitecture":{  
+                     "title":"Landscape Architecture",
+                     "inputs":{  
+                        "time":{  
+                           "placeholder":"Time",
+                           "value":integer
+                        },
+                        "requests":{  
+                           "placeholder":"Requests",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "plantsSoilsBiometeorology":{  
+                     "title":"Plants, Soils, & Biometeorology",
+                     "inputs":{  
+                        "time":{  
+                           "placeholder":"Time",
+                           "value":integer
+                        },
+                        "requests":{  
+                           "placeholder":"Requests",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "extension":{  
+                     "title":"Extension",
+                     "inputs":{  
+                        "time":{  
+                           "placeholder":"Faculty Count",
+                           "value":integer
+                        },
+                        "studentCount":{  
+                           "placeholder":"Student Count",
+                           "value":integer
+                        }
+                     }
+                  },
+                  "landscapeArchitecture":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "misc":{  
+            "title":"Miscellaneous",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time",
+                  "value":integer
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "utcDevelopment":{  
+            "title":"UTC Development",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         }
+      }
+   },
+   "local":{  
+      "title":"Local",
+      "data":{  
+         "consultants":{  
+            "title":"Consultants",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "schools":{  
+            "title":"Schools",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "scouts":{  
+            "title":"Scouts",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "generalPublic":{  
+            "title":"General Public",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "misc":{  
+            "title":"Miscellaneous",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         }
+      }
+   },
+   "federalAgencies":{  
+      "title":"Federal Agencies",
+      "data":{  
+         "usda":{  
+            "title":"USDA [ARS, USFS, SCS]",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "usdi":{  
+            "title":"USDI [NPS, BLM, NBS]",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "misc":{  
+            "title":"Miscellaneous [NAS, DOD]",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         }
+      }
+   },
+   "other":{  
+      "title":"Other",
+      "data":{  
+         "commercialCompanies":{  
+            "title":"Commercial Companies",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "foreignGovernments":{  
+            "title":"Foreign Governments",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "nonProfitAgencies":{  
+            "title":"Non-Profit Agencies",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "otherUniversities":{  
+            "title":"Other Universities",
+            "inputs":{  
+               "time":{  
+                  "name":"Time",
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "name":"Requests",
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "stateOfUtah":{  
+            "title":"State of Utah [UDOT, UNH]",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         },
+         "otherStates":{  
+            "title":"Other States",
+            "inputs":{  
+               "time":{  
+                  "placeholder":"Time"
+               },
+               "requests":{  
+                  "placeholder":"Requests"
+               }
+            }
+         }
+      }
+   }
+}
+},
+"usage":{  
+"title":"Usage Activiy",
+"activities":{  
+   "libraryActivity":{  
+      "title":"Library Usage",
+      "data":{  
+         "itemsCheckedOut":{  
+            "title":"Items Checked Out",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "visits":{  
+            "title":"Visits",
+            "inputs":[  
+               {  
+                  "placeholder":"Name"
+               }
+            ]
+         }
+      }
+   },
+   "usuVisitation":{  
+      "title":"USU Visitation",
+      "data":{  
+         "biology":{  
+            "title":"Biology",
+            "inputs":{  
+               "facultyCount":{  
+                  "placeholder":"Faculty Count"
+               },
+               "studentCount":{  
+                  "placeholder":"Student Count"
+               }
+            }
+         },
+         "naturalResources":{  
+            "title":"Natural Resources",
+            "inputs":{  
+               "facultyCount":{  
+                  "placeholder":"Faculty Count"
+               },
+               "studentCount":{  
+                  "placeholder":"Student Count"
+               }
+            }
+         },
+         "landscapeArchitecture":{  
+            "title":"Landscape Architecture",
+            "inputs":{  
+               "facultyCount":{  
+                  "placeholder":"Faculty Count"
+               },
+               "studentCount":{  
+                  "placeholder":"Student Count"
+               }
+            }
+         },
+         "plantsSoilsBiometeorology":{  
+            "title":"Plants, Soils, & Biometeorology",
+            "inputs":{  
+               "facultyCount":{  
+                  "placeholder":"Faculty Count"
+               },
+               "studentCount":{  
+                  "placeholder":"Student Count"
+               }
+            }
+         },
+         "extension":{  
+            "title":"Extension",
+            "inputs":{  
+               "facultyCount":{  
+                  "placeholder":"Faculty Count"
+               },
+               "studentCount":{  
+                  "placeholder":"Student Count"
+               }
+            }
+         },
+         "misc":{  
+            "title":"Miscellaneous",
+            "inputs":{  
+               "facultyCount":{  
+                  "placeholder":"Faculty Count"
+               },
+               "studentCount":{  
+                  "placeholder":"Student Count"
+               }
+            }
+         }
+      }
+   },
+   "otherVisitation":{  
+      "title":"Other Visitation",
+      "data":{  
+         "fedUsdi":{  
+            "title":"Federal Agency USDI",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "fedUsda":{  
+            "title":"Federal Agency USDA",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "commercial":{  
+            "title":"Commercial",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "consultants":{  
+            "title":"Consultants",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "otherUniversities":{  
+            "title":"Other Herbaria and Universities",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "nonProfitAgencies":{  
+            "title":"Non-Profit Agencies",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "public":{  
+            "title":"Public",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "boyScouts":{  
+            "title":"Boy Scouts",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "stateOfUtah":{  
+            "title":"State of Utah",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "otherMisc":{  
+            "title":"Miscellaneous",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         }
+      }
+   },
+   "groupUsage":{  
+      "data":{  
+         "otherNonCampusGroups":{  
+            "inputs":[  
+               {  
+                  "placeholder":"Name"
+               }
+            ]
+         },
+         "otherCampusGroups":{  
+            "title":"Other Campus Groups",
+            "openEnded":true,
+            "inputs":[  
+               {  
+                  "placeholder":"Name"
+               }
+            ]
+         },
+         "classUsage":{  
+            "title":"Class Usage",
+            "openEnded":true,
+            "inputs":[  
+               {  
+                  "placeholder":"Name"
+               }
+            ]
+         }
+      }
+   }
+}
+},
+"facebook":{  
+"title":"Facebook Activiy",
+"activities":{  
+   "stats":{  
+      "data":{  
+         "pageLikes":{  
+            "title":"Page Likes",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "reachUtah":{  
+            "title":"Reach - Utah",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "reachUSA":{  
+            "title":"Reach - USA & territories",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "reachNonUS":{  
+            "title":"Reach - Non US",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "numberOfPosts":{  
+            "title":"Number of Posts",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "postReachMax":{  
+            "title":"Post Reach (Max)",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "postReachAverage":{  
+            "title":"Post Reach (Average)",
+            "inputs":{  
+               "count":{  
+                  "name":"Count",
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "postEngagementMax":{  
+            "title":"Post Engagement (Max)",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         },
+         "postEngagementAverage":{  
+            "title":"Post Engagement (Average)",
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count"
+               }
+            }
+         }
+      }
+   }
+}
+}
+},
+"fiscalYear":"1951"
+}
+```
