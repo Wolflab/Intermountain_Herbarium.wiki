@@ -1,4 +1,3 @@
-Endpoint | Description
----------- | -------------
-1 | The start date is after end date.
-2 | The start date is before the current date.
+Endpoint | Type | Description
+---------- | ----- | -------------
+/login | POST | Uses body.hash to authenticate the user. Returns a api key on success.
