@@ -1,5 +1,5 @@
 ### Closed Service Object
-```json
+```javascript
 { 
     "_id" : ObjectId(string), 
     "requester" : string, 
@@ -7,7 +7,7 @@
     "serviceToPerform" : string, 
     "serviceSubOrganization" : string, 
     "status" : "Closed", 
-    "dateRequested" : dateString", 
+    "dateRequested" : dateString, 
     "completedBy" : string, 
     "time" : integer, 
     "charge" : integer, 
@@ -16,7 +16,7 @@
 }
 ```
 ### Open Service Object
-```json
+```javascript
 { 
     "_id" : ObjectId(string), 
     "requester" : string, 
