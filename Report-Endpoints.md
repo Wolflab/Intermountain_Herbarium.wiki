@@ -1,4 +1,5 @@
 All of these endpoint require an API key in the HTTP headers key attribute.
+
 Endpoint | Type | Description
 ---------- | ----- | -------------
 /report/interim| GET | Returns the interim report, using the current numbers for the year from the DB and external sites, available for saving.
