@@ -287,10 +287,19 @@
                         }
                      }
                   },
-                  "landscapeArchitecture":"Time"
-               },
-               "requests":{  
-                  "placeholder":"Requests"
+                  "landscapeArchitecture":{  
+                     "title":"Extension",
+                     "inputs":{  
+                        "time":{  
+                           "placeholder":"Faculty Count",
+                           "value":integer
+                        },
+                        "studentCount":{  
+                           "placeholder":"Student Count",
+                           "value":integer
+                        }
+                     }
+                  }
                }
             }
          },
@@ -302,7 +311,8 @@
                   "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -310,10 +320,12 @@
             "title":"UTC Development",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          }
@@ -326,10 +338,12 @@
             "title":"Consultants",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -337,10 +351,12 @@
             "title":"Schools",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -348,10 +364,12 @@
             "title":"Scouts",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -359,10 +377,12 @@
             "title":"General Public",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -370,10 +390,12 @@
             "title":"Miscellaneous",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          }
@@ -386,10 +408,12 @@
             "title":"USDA [ARS, USFS, SCS]",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -397,10 +421,12 @@
             "title":"USDI [NPS, BLM, NBS]",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -408,10 +434,12 @@
             "title":"Miscellaneous [NAS, DOD]",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          }
@@ -424,10 +452,12 @@
             "title":"Commercial Companies",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -435,10 +465,12 @@
             "title":"Foreign Governments",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -446,10 +478,12 @@
             "title":"Non-Profit Agencies",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -457,12 +491,12 @@
             "title":"Other Universities",
             "inputs":{  
                "time":{  
-                  "name":"Time",
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
-               "requests":{  
-                  "name":"Requests",
-                  "placeholder":"Requests"
+               "requests":{
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -470,10 +504,12 @@
             "title":"State of Utah [UDOT, UNH]",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          },
@@ -481,10 +517,12 @@
             "title":"Other States",
             "inputs":{  
                "time":{  
-                  "placeholder":"Time"
+                  "placeholder":"Time",
+                  "value":integer
                },
                "requests":{  
-                  "placeholder":"Requests"
+                  "placeholder":"Requests",
+                  "value":integer
                }
             }
          }
@@ -502,17 +540,19 @@
             "title":"Items Checked Out",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
          "visits":{  
             "title":"Visits",
-            "inputs":[  
-               {  
-                  "placeholder":"Name"
+            "inputs":{  
+               "count":{  
+                  "placeholder":"Count",
+                  "value":integer
                }
-            ]
+            }
          }
       }
    },
@@ -523,10 +563,12 @@
             "title":"Biology",
             "inputs":{  
                "facultyCount":{  
-                  "placeholder":"Faculty Count"
+                  "placeholder":"Faculty Count",
+                  "value":integer
                },
                "studentCount":{  
-                  "placeholder":"Student Count"
+                  "placeholder":"Student Count",
+                  "value":integer
                }
             }
          },
@@ -534,10 +576,12 @@
             "title":"Natural Resources",
             "inputs":{  
                "facultyCount":{  
-                  "placeholder":"Faculty Count"
+                  "placeholder":"Faculty Count",
+                  "value":integer
                },
                "studentCount":{  
-                  "placeholder":"Student Count"
+                  "placeholder":"Student Count",
+                  "value":integer
                }
             }
          },
@@ -545,10 +589,12 @@
             "title":"Landscape Architecture",
             "inputs":{  
                "facultyCount":{  
-                  "placeholder":"Faculty Count"
+                  "placeholder":"Faculty Count",
+                  "value":integer
                },
                "studentCount":{  
-                  "placeholder":"Student Count"
+                  "placeholder":"Student Count",
+                  "value":integer
                }
             }
          },
@@ -556,10 +602,12 @@
             "title":"Plants, Soils, & Biometeorology",
             "inputs":{  
                "facultyCount":{  
-                  "placeholder":"Faculty Count"
+                  "placeholder":"Faculty Count",
+                  "value":integer
                },
                "studentCount":{  
-                  "placeholder":"Student Count"
+                  "placeholder":"Student Count",
+                  "value":integer
                }
             }
          },
@@ -567,10 +615,12 @@
             "title":"Extension",
             "inputs":{  
                "facultyCount":{  
-                  "placeholder":"Faculty Count"
+                  "placeholder":"Faculty Count",
+                  "value":integer
                },
                "studentCount":{  
-                  "placeholder":"Student Count"
+                  "placeholder":"Student Count",
+                  "value":integer
                }
             }
          },
@@ -578,10 +628,12 @@
             "title":"Miscellaneous",
             "inputs":{  
                "facultyCount":{  
-                  "placeholder":"Faculty Count"
+                  "placeholder":"Faculty Count",
+                  "value":integer
                },
                "studentCount":{  
-                  "placeholder":"Student Count"
+                  "placeholder":"Student Count",
+                  "value":integer
                }
             }
          }
@@ -594,7 +646,8 @@
             "title":"Federal Agency USDI",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -602,7 +655,8 @@
             "title":"Federal Agency USDA",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -610,7 +664,8 @@
             "title":"Commercial",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -618,7 +673,8 @@
             "title":"Consultants",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -626,7 +682,8 @@
             "title":"Other Herbaria and Universities",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -634,7 +691,8 @@
             "title":"Non-Profit Agencies",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -642,7 +700,8 @@
             "title":"Public",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -650,7 +709,8 @@
             "title":"Boy Scouts",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -658,7 +718,8 @@
             "title":"State of Utah",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -666,7 +727,8 @@
             "title":"Miscellaneous",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          }
@@ -675,29 +737,17 @@
    "groupUsage":{  
       "data":{  
          "otherNonCampusGroups":{  
-            "inputs":[  
-               {  
-                  "placeholder":"Name"
-               }
-            ]
+            "inputs":[ Object ]
          },
          "otherCampusGroups":{  
             "title":"Other Campus Groups",
             "openEnded":true,
-            "inputs":[  
-               {  
-                  "placeholder":"Name"
-               }
-            ]
+            "inputs":[ Object ]
          },
          "classUsage":{  
             "title":"Class Usage",
             "openEnded":true,
-            "inputs":[  
-               {  
-                  "placeholder":"Name"
-               }
-            ]
+            "inputs":[ Object ]
          }
       }
    }
@@ -712,7 +762,8 @@
             "title":"Page Likes",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -720,7 +771,8 @@
             "title":"Reach - Utah",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -728,7 +780,8 @@
             "title":"Reach - USA & territories",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -736,7 +789,8 @@
             "title":"Reach - Non US",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -744,7 +798,8 @@
             "title":"Number of Posts",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -752,7 +807,8 @@
             "title":"Post Reach (Max)",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -761,7 +817,8 @@
             "inputs":{  
                "count":{  
                   "name":"Count",
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -769,7 +826,8 @@
             "title":"Post Engagement (Max)",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          },
@@ -777,7 +835,8 @@
             "title":"Post Engagement (Average)",
             "inputs":{  
                "count":{  
-                  "placeholder":"Count"
+                  "placeholder":"Count",
+                  "value":integer
                }
             }
          }
@@ -786,6 +845,6 @@
 }
 }
 },
-"fiscalYear":"1951"
+"fiscalYear":integer
 }
 ```
