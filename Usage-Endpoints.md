@@ -1,3 +1,4 @@
 Endpoint | Type | Description
 ---------- | ----- | -------------
-/login | POST | Uses body.hash to authenticate the user. Returns a api key on success.
+/usage/all| GET | Returns all of the [Usage Object](https://github.com/Wolflab/Intermountain_Herbarium/wiki/Usage-Schema) from the DB.
+/usage/insert | POST | Inserts the body into the Usage Collection, advised to use the [Usage Object](https://github.com/Wolflab/Intermountain_Herbarium/wiki/Usage-Schema) structure.
