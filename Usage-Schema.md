@@ -1,6 +1,18 @@
-{ "_id" : ObjectId("59e13cdb2adf83104b3815f6"), "usage" : "Other Visitation", "subUsage" : "Public", "organization"
- : "Other", "date" : "10/13/2017", "fiscalYear" : 2017, "purpose" : "Visit", "names" : [ "Louise Richens" ], "count
-" : 1 }
+### Usage Object
+```javascript
+{ 
+    "_id" : ObjectId(string), 
+    "usage" : string, 
+    "subUsage" : string, 
+    "organization": string, 
+    "date" : dateString, 
+    "fiscalYear" : integer, 
+    "purpose" : string, 
+    "names" : [ string ], 
+    "count" : integer 
+}
+````
+
 { "_id" : ObjectId("59e4d4772adf83104b3815f7"), "usage" : "USU Visitation", "subUsage" : "Landscape Architecture", 
 "organization" : "Utah State University", "date" : "10/16/2017", "fiscalYear" : 2017, "purpose" : "Plant ID", "name
 s" : [ "Nicholas LeSchofs", "" ], "studentCount" : null, "facultyCount" : 0 }
