@@ -1,4 +1,5 @@
-Endpoint | Description
----------- | -------------
-1 | The start date is after end date.
-2 | The start date is before the current date.
+Endpoint | Type | Description
+---------- | ----- | -------------
+/graph/database/svg | GET | Downloads the graph svg with the database related numbers.
+/graph/total/svg | GET | Downloads the graph svg with the total specimen numbers.
+/graph/report/:year | GET | Downloads the report csv with the yearly numbers.
