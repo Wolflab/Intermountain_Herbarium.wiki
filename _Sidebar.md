@@ -1,2 +1,2 @@
-1.[Home](https://github.com/<Username>/<Project Name>/wiki)
-+ [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>)
+1.[Home](https://github.com/Wolflab/Intermountain_Herbarium/wiki)
++ [Graph Endpoints](https://github.com/Wolflab/Intermountain_Herbarium/wiki/Graph-Endpoints)
